@@ -253,15 +253,15 @@ Python database application development using DAO, Service and Model layers.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=AnilYadav17&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=AnilYadav17&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&v=20261219" alt="GitHub Stats"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnilYadav17&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnilYadav17&layout=compact&theme=tokyonight&hide_border=true&v=20261219" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=AnilYadav17&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=AnilYadav17&theme=tokyonight&hide_border=true&v=20261219" alt="GitHub Streak"/>
 
 <br/><br/>
 
