@@ -231,6 +231,11 @@ Python database application development using DAO, Service and Model layers.
 
 <br/>
 
+- [FastAPI Projects](https://github.com/AnilYadav17/Fast-Api-Projects) — FastAPI, Pydantic, SQLAlchemy ORM, relationships, and JWT auth demos.
+- [ORMTOOLS](https://github.com/AnilYadav17/ORMTOOLS) — SQLAlchemy ORM models, relationships, and layered architecture practice.
+- [PDBC](https://github.com/AnilYadav17/PDBC) — Python Database Connectivity (MySQL) with DAO and service layers.
+- [Bootstrap](https://github.com/AnilYadav17/Bootstrap) — Responsive UI layouts and Bootstrap components.
+- [DOM](https://github.com/AnilYadav17/DOM) — JavaScript DOM manipulation and interactive web practice.
 - [DSA Using Python](https://github.com/AnilYadav17/DSA_Using_Python) — Data Structures and Algorithms practice.
 - [Attendance Management System](https://github.com/AnilYadav17/Attendance_Management_System) — Attendance tracking and management.
 
